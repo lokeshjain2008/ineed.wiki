@@ -9,6 +9,10 @@
 
 ### Technologies used
 
+- [Meteor](https://www.meteor.com/) 
+- React
+- mongoDb [link](https://docs.mongodb.com/manual/tutorial)
+
 
 ### How to Use
 
